@@ -21,6 +21,14 @@ Madagascar-focused source discovery for humanitarian data, weather/cyclone conte
 
 ## Install
 
+Requires Node.js 20+.
+
+```bash
+claude mcp add madagascar -- npx -y mcp-madagascar-data
+```
+
+From source:
+
 ```bash
 npm install
 npm run build
@@ -35,7 +43,7 @@ npm run dev
   "mcpServers": {
     "madagascar": {
       "command": "npx",
-      "args": ["@hug0x0/mcp-madagascar"]
+      "args": ["-y", "mcp-madagascar-data"]
     }
   }
 }

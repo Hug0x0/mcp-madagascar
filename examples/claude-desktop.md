@@ -5,7 +5,7 @@
   "mcpServers": {
     "madagascar": {
       "command": "npx",
-      "args": ["@hug0x0/mcp-madagascar"]
+      "args": ["-y", "mcp-madagascar-data"]
     }
   }
 }

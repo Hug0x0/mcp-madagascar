@@ -1,10 +1,11 @@
 {
-  "name": "@hug0x0/mcp-madagascar",
+  "name": "mcp-madagascar-data",
   "version": "0.1.0",
+  "mcpName": "io.github.Hug0x0/mcp-madagascar",
   "description": "MCP server for Madagascar humanitarian, weather, risk, and open-data source discovery.",
   "type": "module",
   "bin": {
-    "mcp-madagascar": "./dist/index.js"
+    "mcp-madagascar-data": "./dist/index.js"
   },
   "files": [
     "dist",
