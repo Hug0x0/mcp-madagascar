@@ -1,6 +1,6 @@
 {
   "name": "mcp-madagascar-data",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.Hug0x0/mcp-madagascar",
   "description": "MCP server for Madagascar humanitarian, weather, risk, and open-data source discovery.",
   "type": "module",
