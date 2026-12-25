@@ -25,10 +25,6 @@ const CONFIG = {
       "url": "https://data.humdata.org/api/3/action/group_show?id=mdg"
     },
     {
-      "title": "Météo Madagascar climate maproom",
-      "url": "https://map.meteomadagascar.mg/index.html"
-    },
-    {
       "title": "Open-Meteo API",
       "url": "https://open-meteo.com/"
     },
@@ -40,7 +36,7 @@ const CONFIG = {
   "examples": [
     "Find humanitarian datasets for Madagascar.",
     "List official or widely used Madagascar risk-data sources.",
-    "Get a source excerpt from the climate maproom."
+    "Get a source excerpt from Open-Meteo."
   ],
   "dataGouvDefaultQuery": "Madagascar",
   "localItems": [

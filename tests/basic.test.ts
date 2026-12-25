@@ -16,10 +16,6 @@ describe('mcp-madagascar', () => {
             "url": "https://data.humdata.org/api/3/action/group_show?id=mdg"
       },
       {
-            "title": "Météo Madagascar climate maproom",
-            "url": "https://map.meteomadagascar.mg/index.html"
-      },
-      {
             "title": "Open-Meteo API",
             "url": "https://open-meteo.com/"
       },

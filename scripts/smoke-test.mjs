@@ -10,10 +10,6 @@ const sources = [
     "https://data.humdata.org/api/3/action/group_show?id=mdg"
   ],
   [
-    "Météo Madagascar climate maproom",
-    "https://map.meteomadagascar.mg/index.html"
-  ],
-  [
     "Open-Meteo API",
     "https://open-meteo.com/"
   ],
